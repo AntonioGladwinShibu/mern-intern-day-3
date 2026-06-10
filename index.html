@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow Pro</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+<div class="bg"></div>
+
+<div class="container">
+
+    <h1><i class="fa-solid fa-list-check"></i> TaskFlow Pro</h1>
+
+    <p class="subtitle">
+        Organize your day like a professional
+    </p>
+
+    <div class="input-area">
+
+        <input
+        type="text"
+        id="taskInput"
+        placeholder="Enter your task...">
+
+        <button id="addBtn">
+            <i class="fa-solid fa-plus"></i>
+            Add Task
+        </button>
+
+    </div>
+
+    <p id="error"></p>
+
+    <div class="stats">
+
+        <div class="card">
+            <h3 id="totalTasks">0</h3>
+            <span>Total Tasks</span>
+        </div>
+
+        <div class="card">
+            <h3 id="completedTasks">0</h3>
+            <span>Completed</span>
+        </div>
+
+    </div>
+
+    <button id="clearAll">
+        <i class="fa-solid fa-trash"></i>
+        Clear All
+    </button>
+
+    <ul id="taskList"></ul>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>s
